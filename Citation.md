@@ -1,4 +1,4 @@
-If you find BandUP useful in your research, acknowledge the use of BandUP (or a modified version of it when this is the case) in your work. You should also read and cite the papers below (and the appropriate references therein):
+If you find BandUP useful in your research, please acknowledge the use of BandUP (or a modified version of it when this is the case) in your work. You should also read and cite the papers below (and the appropriate references therein):
 
 > Paulo V. C. Medeiros, Sven Stafström and Jonas Björk, [Phys. Rev. B 89, 041407(R) (2014) (http://dx.doi.org/10.1103/PhysRevB.89.041407)
 
