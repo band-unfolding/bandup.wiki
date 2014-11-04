@@ -4,7 +4,7 @@
 
 * Paulo V. C. Medeiros, Stepan S. Tsirkin, Sven Stafström and Jonas Björk, [arXiv:1409.5343, Submitted (2014)](http://arxiv.org/abs/1409.5343)
 
-<div class="align-center">The current version of BandUP can be used as a standalone post-processing band unfolding tool for calculations performed using the VASP code. In principle, the only part of BandUP that needs to be changed so that it can be used with other plane-wave codes is the module that reads the plane-wave coefficients.</div><br>
+<div class="align-center">The current version of BandUP can be used as a standalone post-processing band unfolding tool for calculations performed using VASP or Quantum ESPRESSO. Don't hesitate to contact us if you use other plane-wave code and you would like to have support to it added too. As usual, we'll do our best to help you out. This, of course, will be faster if you can collaborate with us. For instance, if you write and/or send us a routine to read the wavefunctions produced by your code, then we'd only need to write an interface to it.</div><br>
 
 <div class="align-center">No explicit calculations involving the reference primitive cell are needed, as the spectral weights used for the unfolding can be obtained entirely from some selected coefficients of the plane-waves that span the supercell eigenstates (see V. Popescu and A. Zunger, [Phys. Rev. B 85, 085201 (2012)](http://dx.doi.org/10.1103/PhysRevB.85.085201) and our preprint, [arXiv:1409.5343](http://arxiv.org/abs/1409.5343)). One only needs to know the primitive cell vectors to determine the geometric unfolding relations.</div><br>
 
