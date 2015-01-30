@@ -2,7 +2,7 @@
 
 * Paulo V. C. Medeiros, Sven Stafström and Jonas Björk, [Phys. Rev. B 89, 041407(R) (2014)](http://dx.doi.org/10.1103/PhysRevB.89.041407)
 
-* Paulo V. C. Medeiros, Stepan S. Tsirkin, Sven Stafström and Jonas Björk, [arXiv:1409.5343, Submitted (2014)](http://arxiv.org/abs/1409.5343)
+* Paulo V. C. Medeiros, Stepan S. Tsirkin, Sven Stafström and Jonas Björk, [Phys. Rev. B 91, 041116(R) (2015)](http://dx.doi.org/10.1103/PhysRevB.91.041116)
 
 <div class="align-center">The current version of BandUP can be used as a standalone post-processing band unfolding tool for calculations performed using VASP or Quantum ESPRESSO. Don't hesitate to contact us if you use other plane-wave code and you would like to have support to it added too. As usual, we'll do our best to help you out. This, of course, will be faster if you can collaborate with us. For instance, if you write and/or send us a routine to read the wavefunctions produced by your code, then we'd only need to write an interface to it.</div><br>
 
